@@ -1,25 +1,25 @@
 {
   "files": {
     "main.css": "/static/css/main.bbe94ff6.css",
-    "main.js": "/static/js/main.1b3d3285.js",
-    "refractor-prismjs-vendor.js": "/static/js/refractor-prismjs-vendor.553332e9.js",
-    "parse5-vendor.js": "/static/js/parse5-vendor.44fc5b4b.js",
-    "react-vendor.js": "/static/js/react-vendor.690b5d1f.js",
-    "babel-vendor.js": "/static/js/babel-vendor.8b65a15d.js",
+    "main.js": "/static/js/main.f4ccac07.js",
+    "refractor-prismjs-vendor.js": "/static/js/refractor-prismjs-vendor.46f54bac.js",
+    "parse5-vendor.js": "/static/js/parse5-vendor.50452d91.js",
+    "react-vendor.js": "/static/js/react-vendor.4f6f5990.js",
+    "babel-vendor.js": "/static/js/babel-vendor.23f5d52c.js",
     "index.html": "/index.html",
     "main.bbe94ff6.css.map": "/static/css/main.bbe94ff6.css.map",
-    "main.1b3d3285.js.map": "/static/js/main.1b3d3285.js.map",
-    "refractor-prismjs-vendor.553332e9.js.map": "/static/js/refractor-prismjs-vendor.553332e9.js.map",
-    "parse5-vendor.44fc5b4b.js.map": "/static/js/parse5-vendor.44fc5b4b.js.map",
-    "react-vendor.690b5d1f.js.map": "/static/js/react-vendor.690b5d1f.js.map",
-    "babel-vendor.8b65a15d.js.map": "/static/js/babel-vendor.8b65a15d.js.map"
+    "main.f4ccac07.js.map": "/static/js/main.f4ccac07.js.map",
+    "refractor-prismjs-vendor.46f54bac.js.map": "/static/js/refractor-prismjs-vendor.46f54bac.js.map",
+    "parse5-vendor.50452d91.js.map": "/static/js/parse5-vendor.50452d91.js.map",
+    "react-vendor.4f6f5990.js.map": "/static/js/react-vendor.4f6f5990.js.map",
+    "babel-vendor.23f5d52c.js.map": "/static/js/babel-vendor.23f5d52c.js.map"
   },
   "entrypoints": [
-    "static/js/refractor-prismjs-vendor.553332e9.js",
-    "static/js/parse5-vendor.44fc5b4b.js",
-    "static/js/react-vendor.690b5d1f.js",
-    "static/js/babel-vendor.8b65a15d.js",
+    "static/js/refractor-prismjs-vendor.46f54bac.js",
+    "static/js/parse5-vendor.50452d91.js",
+    "static/js/react-vendor.4f6f5990.js",
+    "static/js/babel-vendor.23f5d52c.js",
     "static/css/main.bbe94ff6.css",
-    "static/js/main.1b3d3285.js"
+    "static/js/main.f4ccac07.js"
   ]
 }
