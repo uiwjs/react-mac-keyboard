@@ -29,7 +29,7 @@ const keyCodeData: KeyCodeData[] = [
   { keycode: 121, name: ['F10'] },
   { keycode: 122, name: ['F11'] },
   { keycode: 123, name: ['F12'] },
-  { keycode: -1, name: ['〇'] },
+  { keycode: -2, name: ['〇'] },
   { keycode: 192, name: ['~', '`'] },
   { keycode: 49, name: ['!', '1'] },
   { keycode: 50, name: ['@', '2'] },
